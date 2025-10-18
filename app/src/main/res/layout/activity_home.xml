@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp"
+    android:background="#E3F2FD">
+
+    <!-- Tiêu đề -->
+    <TextView
+        android:id="@+id/txtTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="THÔNG TIN SINH VIÊN"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#0D47A1"
+        android:layout_marginBottom="32dp" />
+
+    <!-- Họ và tên -->
+    <TextView
+        android:id="@+id/txtName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Họ và tên: Trần Hồng Việt"
+        android:textSize="18sp"
+        android:textColor="#1A237E"
+        android:layout_marginBottom="12dp" />
+
+    <!-- Mã sinh viên -->
+    <TextView
+        android:id="@+id/txtStudentId"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Mã sinh viên: 23115053122345"
+        android:textSize="18sp"
+        android:textColor="#1A237E"
+        android:layout_marginBottom="12dp" />
+
+    <!-- Ngày sinh -->
+    <TextView
+        android:id="@+id/txtBirth"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Ngày sinh: 06/08/2005"
+        android:textSize="18sp"
+        android:textColor="#1A237E"
+        android:layout_marginBottom="12dp" />
+
+    <!-- Ngành học -->
+    <TextView
+        android:id="@+id/txtMajor"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Ngành học: Công nghệ thông tin"
+        android:textSize="18sp"
+        android:textColor="#1A237E"
+        android:layout_marginBottom="12dp" />
+
+    <!-- Quê quán -->
+    <TextView
+        android:id="@+id/txtAddress"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Quê quán: Khánh Hòa"
+        android:textSize="18sp"
+        android:textColor="#1A237E"
+        android:layout_marginBottom="40dp" />
+
+    <!-- Nút đăng xuất -->
+    <Button
+        android:id="@+id/btnLogout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Đăng xuất"
+        android:backgroundTint="#1976D2"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        android:padding="10dp"
+        android:layout_marginTop="24dp" />
+
+</LinearLayout>
